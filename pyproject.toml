@@ -1,0 +1,17 @@
+[project]
+name = "cloudgripper-api"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pybase64",
+    "requests",
+    "opencv-python",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["client"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
